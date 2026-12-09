@@ -18,7 +18,7 @@
   "target": 0.95,
   "universe": 2436
  },
- "generated": "2026-12-08T13:33:22+00:00",
+ "generated": "2026-12-09T15:14:54+00:00",
  "lastRun": {
   "cap": 600,
   "capped": false,
@@ -26,18 +26,18 @@
   "listingCalls": 1,
   "mode": "daily",
   "notInUniverse": 213,
-  "problems": 4,
+  "problems": 2,
   "quarters": [
    "2025-12-31",
    "2026-03-31",
    "2026-06-30",
    "2026-09-30"
   ],
-  "requests": 18,
-  "skipped": 2177,
+  "requests": 5,
+  "skipped": 2190,
   "smeDropped": 0,
-  "stored": 13,
-  "xbrl": 15
+  "stored": 0,
+  "xbrl": 2
  },
  "missingCount": {
   "2025-12-31": 704,
@@ -65,11 +65,11 @@
    },
    {
     "reason": "no filing in the listing windows checked so far",
-    "symbol": "SBIFUNDS"
+    "symbol": "MANIPALHOS"
    },
    {
     "reason": "no filing in the listing windows checked so far",
-    "symbol": "MANIPALHOS"
+    "symbol": "SBIFUNDS"
    },
    {
     "reason": "no filing in the listing windows checked so far",
@@ -125,19 +125,11 @@
    },
    {
     "reason": "no filing in the listing windows checked so far",
-    "symbol": "CLEANMAX"
-   },
-   {
-    "reason": "no filing in the listing windows checked so far",
     "symbol": "BAYERCROP"
    },
    {
     "reason": "no filing in the listing windows checked so far",
-    "symbol": "FRACTAL"
-   },
-   {
-    "reason": "no filing in the listing windows checked so far",
-    "symbol": "BONFIG"
+    "symbol": "CLEANMAX"
    },
    {
     "reason": "no filing in the listing windows checked so far",
@@ -145,7 +137,15 @@
    },
    {
     "reason": "no filing in the listing windows checked so far",
+    "symbol": "FRACTAL"
+   },
+   {
+    "reason": "no filing in the listing windows checked so far",
     "symbol": "BAJAJNIV"
+   },
+   {
+    "reason": "no filing in the listing windows checked so far",
+    "symbol": "BONFIG"
    }
   ],
   "2026-03-31": [
@@ -163,11 +163,11 @@
    },
    {
     "reason": "no filing in the listing windows checked so far",
-    "symbol": "SBIFUNDS"
+    "symbol": "MANIPALHOS"
    },
    {
     "reason": "no filing in the listing windows checked so far",
-    "symbol": "MANIPALHOS"
+    "symbol": "SBIFUNDS"
    },
    {
     "reason": "no filing in the listing windows checked so far",
@@ -219,11 +219,11 @@
    },
    {
     "reason": "no filing in the listing windows checked so far",
-    "symbol": "BONFIG"
+    "symbol": "BAJAJNIV"
    },
    {
     "reason": "no filing in the listing windows checked so far",
-    "symbol": "BAJAJNIV"
+    "symbol": "BONFIG"
    },
    {
     "reason": "no filing in the listing windows checked so far",
@@ -231,19 +231,19 @@
    },
    {
     "reason": "no filing in the listing windows checked so far",
-    "symbol": "HORIZONIND"
-   },
-   {
-    "reason": "no filing in the listing windows checked so far",
     "symbol": "VEDPOWER"
    },
    {
     "reason": "no filing in the listing windows checked so far",
-    "symbol": "EDELALTS"
+    "symbol": "HORIZONIND"
    },
    {
     "reason": "no filing in the listing windows checked so far",
     "symbol": "ESDS"
+   },
+   {
+    "reason": "no filing in the listing windows checked so far",
+    "symbol": "EDELALTS"
    },
    {
     "reason": "no filing in the listing windows checked so far",
@@ -261,11 +261,11 @@
    },
    {
     "reason": "no filing in the listing windows checked so far",
-    "symbol": "SBIFUNDS"
+    "symbol": "MANIPALHOS"
    },
    {
     "reason": "no filing in the listing windows checked so far",
-    "symbol": "MANIPALHOS"
+    "symbol": "SBIFUNDS"
    },
    {
     "reason": "no filing in the listing windows checked so far",
@@ -325,11 +325,11 @@
    },
    {
     "reason": "no filing in the listing windows checked so far",
-    "symbol": "BONFIG"
+    "symbol": "BAJAJNIV"
    },
    {
     "reason": "no filing in the listing windows checked so far",
-    "symbol": "BAJAJNIV"
+    "symbol": "BONFIG"
    },
    {
     "reason": "no filing in the listing windows checked so far",
@@ -341,11 +341,11 @@
    },
    {
     "reason": "no filing in the listing windows checked so far",
-    "symbol": "EDELALTS"
+    "symbol": "ESDS"
    },
    {
     "reason": "no filing in the listing windows checked so far",
-    "symbol": "ESDS"
+    "symbol": "EDELALTS"
    },
    {
     "reason": "no filing in the listing windows checked so far",
@@ -443,15 +443,15 @@
    },
    {
     "reason": "no filing in the listing windows checked so far",
-    "symbol": "SFCTECH"
+    "symbol": "KPL"
    },
    {
     "reason": "no filing in the listing windows checked so far",
     "symbol": "HAWKINCOOK"
    },
    {
-    "reason": "filed, not yet stored (capped run or failed download: see _problems.json)",
-    "symbol": "AONESTEELS"
+    "reason": "no filing in the listing windows checked so far",
+    "symbol": "SFCTECH"
    }
   ]
  }
