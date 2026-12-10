@@ -1,5 +1,5 @@
 {
- "lastChecked": "2026-12-09T20:44:45+05:30",
+ "lastChecked": "2026-12-10T09:55:13+05:30",
  "noData": {
   "2023-11-14": {
    "checks": 1,
@@ -1444,6 +1444,10 @@
   "2026-12-06": {
    "checks": 4,
    "final": true
+  },
+  "2026-12-10": {
+   "checks": 1,
+   "final": false
   }
  },
  "snapshotsChecked": {
