@@ -1,7 +1,7 @@
 {
  "coverage": {
-  "completeCompanies": 1726,
-  "completeShare": 0.7085,
+  "completeCompanies": 1722,
+  "completeShare": 0.7092,
   "meetsTarget": false,
   "quarters": [
    "2025-12-31",
@@ -10,22 +10,22 @@
    "2026-09-30"
   ],
   "storedPerQuarter": {
-   "2025-12-31": 1732,
-   "2026-03-31": 1763,
-   "2026-06-30": 1870,
-   "2026-09-30": 2178
+   "2025-12-31": 1728,
+   "2026-03-31": 1759,
+   "2026-06-30": 1864,
+   "2026-09-30": 2169
   },
   "target": 0.95,
-  "universe": 2436
+  "universe": 2428
  },
- "generated": "2026-12-09T15:14:54+00:00",
+ "generated": "2026-12-10T17:06:35+00:00",
  "lastRun": {
   "cap": 600,
   "capped": false,
   "invalid": 2,
   "listingCalls": 1,
   "mode": "daily",
-  "notInUniverse": 213,
+  "notInUniverse": 222,
   "problems": 2,
   "quarters": [
    "2025-12-31",
@@ -34,16 +34,16 @@
    "2026-09-30"
   ],
   "requests": 5,
-  "skipped": 2190,
+  "skipped": 2181,
   "smeDropped": 0,
   "stored": 0,
   "xbrl": 2
  },
  "missingCount": {
-  "2025-12-31": 704,
-  "2026-03-31": 673,
-  "2026-06-30": 566,
-  "2026-09-30": 258
+  "2025-12-31": 700,
+  "2026-03-31": 669,
+  "2026-06-30": 564,
+  "2026-09-30": 259
  },
  "missingSample": {
   "2025-12-31": [
@@ -61,11 +61,11 @@
    },
    {
     "reason": "no filing in the listing windows checked so far",
-    "symbol": "MCX"
+    "symbol": "MANIPALHOS"
    },
    {
     "reason": "no filing in the listing windows checked so far",
-    "symbol": "MANIPALHOS"
+    "symbol": "MCX"
    },
    {
     "reason": "no filing in the listing windows checked so far",
@@ -90,6 +90,10 @@
    {
     "reason": "no filing in the listing windows checked so far",
     "symbol": "ZETWERK"
+   },
+   {
+    "reason": "no filing in the listing windows checked so far",
+    "symbol": "ENCUBE"
    },
    {
     "reason": "no filing in the listing windows checked so far",
@@ -121,10 +125,6 @@
    },
    {
     "reason": "no filing in the listing windows checked so far",
-    "symbol": "SEDEMAC"
-   },
-   {
-    "reason": "no filing in the listing windows checked so far",
     "symbol": "BAYERCROP"
    },
    {
@@ -133,7 +133,7 @@
    },
    {
     "reason": "no filing in the listing windows checked so far",
-    "symbol": "CMPDI"
+    "symbol": "SEDEMAC"
    },
    {
     "reason": "no filing in the listing windows checked so far",
@@ -159,11 +159,11 @@
    },
    {
     "reason": "no filing in the listing windows checked so far",
-    "symbol": "MCX"
+    "symbol": "MANIPALHOS"
    },
    {
     "reason": "no filing in the listing windows checked so far",
-    "symbol": "MANIPALHOS"
+    "symbol": "MCX"
    },
    {
     "reason": "no filing in the listing windows checked so far",
@@ -188,6 +188,10 @@
    {
     "reason": "no filing in the listing windows checked so far",
     "symbol": "ZETWERK"
+   },
+   {
+    "reason": "no filing in the listing windows checked so far",
+    "symbol": "ENCUBE"
    },
    {
     "reason": "no filing in the listing windows checked so far",
@@ -231,15 +235,11 @@
    },
    {
     "reason": "no filing in the listing windows checked so far",
-    "symbol": "VEDPOWER"
-   },
-   {
-    "reason": "no filing in the listing windows checked so far",
     "symbol": "HORIZONIND"
    },
    {
     "reason": "no filing in the listing windows checked so far",
-    "symbol": "ESDS"
+    "symbol": "VEDPOWER"
    },
    {
     "reason": "no filing in the listing windows checked so far",
@@ -247,7 +247,7 @@
    },
    {
     "reason": "no filing in the listing windows checked so far",
-    "symbol": "KARAMTARA"
+    "symbol": "ESDS"
    }
   ],
   "2026-06-30": [
@@ -257,11 +257,11 @@
    },
    {
     "reason": "no filing in the listing windows checked so far",
-    "symbol": "MCX"
+    "symbol": "MANIPALHOS"
    },
    {
     "reason": "no filing in the listing windows checked so far",
-    "symbol": "MANIPALHOS"
+    "symbol": "MCX"
    },
    {
     "reason": "no filing in the listing windows checked so far",
@@ -290,6 +290,10 @@
    {
     "reason": "no filing in the listing windows checked so far",
     "symbol": "ZETWERK"
+   },
+   {
+    "reason": "no filing in the listing windows checked so far",
+    "symbol": "ENCUBE"
    },
    {
     "reason": "no filing in the listing windows checked so far",
@@ -341,15 +345,11 @@
    },
    {
     "reason": "no filing in the listing windows checked so far",
-    "symbol": "ESDS"
-   },
-   {
-    "reason": "no filing in the listing windows checked so far",
     "symbol": "EDELALTS"
    },
    {
     "reason": "no filing in the listing windows checked so far",
-    "symbol": "KARAMTARA"
+    "symbol": "ESDS"
    }
   ],
   "2026-09-30": [
@@ -372,6 +372,10 @@
    {
     "reason": "no filing in the listing windows checked so far",
     "symbol": "ZETWERK"
+   },
+   {
+    "reason": "no filing in the listing windows checked so far",
+    "symbol": "ENCUBE"
    },
    {
     "reason": "no filing in the listing windows checked so far",
@@ -403,11 +407,11 @@
    },
    {
     "reason": "no filing in the listing windows checked so far",
-    "symbol": "TIMEX"
+    "symbol": "KOVAI"
    },
    {
     "reason": "no filing in the listing windows checked so far",
-    "symbol": "KOVAI"
+    "symbol": "TIMEX"
    },
    {
     "reason": "no filing in the listing windows checked so far",
@@ -448,10 +452,6 @@
    {
     "reason": "no filing in the listing windows checked so far",
     "symbol": "HAWKINCOOK"
-   },
-   {
-    "reason": "no filing in the listing windows checked so far",
-    "symbol": "SFCTECH"
    }
   ]
  }
