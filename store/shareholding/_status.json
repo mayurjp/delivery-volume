@@ -18,14 +18,14 @@
   "target": 0.95,
   "universe": 2444
  },
- "generated": "2026-12-16T13:39:18+00:00",
+ "generated": "2026-12-17T08:42:24+00:00",
  "lastRun": {
   "cap": 600,
   "capped": false,
   "invalid": 2,
   "listingCalls": 1,
   "mode": "daily",
-  "notInUniverse": 217,
+  "notInUniverse": 218,
   "problems": 2,
   "quarters": [
    "2025-12-31",
@@ -33,11 +33,11 @@
    "2026-06-30",
    "2026-09-30"
   ],
-  "requests": 6,
-  "skipped": 2187,
+  "requests": 5,
+  "skipped": 2185,
   "smeDropped": 0,
-  "stored": 1,
-  "xbrl": 3
+  "stored": 0,
+  "xbrl": 2
  },
  "missingCount": {
   "2025-12-31": 720,
