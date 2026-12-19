@@ -1,7 +1,7 @@
 {
  "coverage": {
   "completeCompanies": 1718,
-  "completeShare": 0.7027,
+  "completeShare": 0.7021,
   "meetsTarget": false,
   "quarters": [
    "2025-12-31",
@@ -16,9 +16,9 @@
    "2026-09-30": 2177
   },
   "target": 0.95,
-  "universe": 2445
+  "universe": 2447
  },
- "generated": "2026-12-18T08:36:45+00:00",
+ "generated": "2026-12-19T08:18:18+00:00",
  "lastRun": {
   "cap": 600,
   "capped": false,
@@ -26,24 +26,24 @@
   "listingCalls": 1,
   "mode": "daily",
   "notInUniverse": 217,
-  "problems": 3,
+  "problems": 2,
   "quarters": [
    "2025-12-31",
    "2026-03-31",
    "2026-06-30",
    "2026-09-30"
   ],
-  "requests": 8,
-  "skipped": 2184,
+  "requests": 5,
+  "skipped": 2187,
   "smeDropped": 0,
-  "stored": 3,
-  "xbrl": 5
+  "stored": 0,
+  "xbrl": 2
  },
  "missingCount": {
-  "2025-12-31": 722,
-  "2026-03-31": 691,
-  "2026-06-30": 586,
-  "2026-09-30": 268
+  "2025-12-31": 724,
+  "2026-03-31": 693,
+  "2026-06-30": 588,
+  "2026-09-30": 270
  },
  "missingSample": {
   "2025-12-31": [
@@ -101,11 +101,15 @@
    },
    {
     "reason": "no filing in the listing windows checked so far",
-    "symbol": "TVSHLTD"
+    "symbol": "PRISMOYO"
    },
    {
     "reason": "no filing in the listing windows checked so far",
     "symbol": "MILKYMIST"
+   },
+   {
+    "reason": "no filing in the listing windows checked so far",
+    "symbol": "TVSHLTD"
    },
    {
     "reason": "no filing in the listing windows checked so far",
@@ -133,19 +137,15 @@
    },
    {
     "reason": "no filing in the listing windows checked so far",
+    "symbol": "FRACTAL"
+   },
+   {
+    "reason": "no filing in the listing windows checked so far",
     "symbol": "LALITHAA"
    },
    {
     "reason": "no filing in the listing windows checked so far",
     "symbol": "BAJAJNIV"
-   },
-   {
-    "reason": "no filing in the listing windows checked so far",
-    "symbol": "FRACTAL"
-   },
-   {
-    "reason": "no filing in the listing windows checked so far",
-    "symbol": "BONFIG"
    }
   ],
   "2026-03-31": [
@@ -199,11 +199,15 @@
    },
    {
     "reason": "no filing in the listing windows checked so far",
-    "symbol": "TVSHLTD"
+    "symbol": "PRISMOYO"
    },
    {
     "reason": "no filing in the listing windows checked so far",
     "symbol": "MILKYMIST"
+   },
+   {
+    "reason": "no filing in the listing windows checked so far",
+    "symbol": "TVSHLTD"
    },
    {
     "reason": "no filing in the listing windows checked so far",
@@ -223,15 +227,11 @@
    },
    {
     "reason": "no filing in the listing windows checked so far",
-    "symbol": "BONFIG"
-   },
-   {
-    "reason": "no filing in the listing windows checked so far",
     "symbol": "JNPR"
    },
    {
     "reason": "no filing in the listing windows checked so far",
-    "symbol": "VEDPOWER"
+    "symbol": "BONFIG"
    },
    {
     "reason": "no filing in the listing windows checked so far",
@@ -239,15 +239,15 @@
    },
    {
     "reason": "no filing in the listing windows checked so far",
+    "symbol": "VEDPOWER"
+   },
+   {
+    "reason": "no filing in the listing windows checked so far",
     "symbol": "EDELALTS"
    },
    {
     "reason": "no filing in the listing windows checked so far",
-    "symbol": "KARAMTARA"
-   },
-   {
-    "reason": "no filing in the listing windows checked so far",
-    "symbol": "HEGRAPHITE"
+    "symbol": "ESDS"
    }
   ],
   "2026-06-30": [
@@ -281,11 +281,11 @@
    },
    {
     "reason": "no filing in the listing windows checked so far",
-    "symbol": "TIINDIA"
+    "symbol": "ZETWERK"
    },
    {
     "reason": "no filing in the listing windows checked so far",
-    "symbol": "ZETWERK"
+    "symbol": "TIINDIA"
    },
    {
     "reason": "no filing in the listing windows checked so far",
@@ -301,11 +301,15 @@
    },
    {
     "reason": "no filing in the listing windows checked so far",
-    "symbol": "TVSHLTD"
+    "symbol": "PRISMOYO"
    },
    {
     "reason": "no filing in the listing windows checked so far",
     "symbol": "MILKYMIST"
+   },
+   {
+    "reason": "no filing in the listing windows checked so far",
+    "symbol": "TVSHLTD"
    },
    {
     "reason": "no filing in the listing windows checked so far",
@@ -329,11 +333,11 @@
    },
    {
     "reason": "no filing in the listing windows checked so far",
-    "symbol": "BONFIG"
+    "symbol": "JNPR"
    },
    {
     "reason": "no filing in the listing windows checked so far",
-    "symbol": "JNPR"
+    "symbol": "BONFIG"
    },
    {
     "reason": "no filing in the listing windows checked so far",
@@ -345,11 +349,7 @@
    },
    {
     "reason": "no filing in the listing windows checked so far",
-    "symbol": "KARAMTARA"
-   },
-   {
-    "reason": "no filing in the listing windows checked so far",
-    "symbol": "HEGRAPHITE"
+    "symbol": "ESDS"
    }
   ],
   "2026-09-30": [
@@ -379,6 +379,10 @@
    },
    {
     "reason": "no filing in the listing windows checked so far",
+    "symbol": "PRISMOYO"
+   },
+   {
+    "reason": "no filing in the listing windows checked so far",
     "symbol": "BAYERCROP"
    },
    {
@@ -399,7 +403,15 @@
    },
    {
     "reason": "no filing in the listing windows checked so far",
+    "symbol": "ATOMBERG"
+   },
+   {
+    "reason": "no filing in the listing windows checked so far",
     "symbol": "TONBO"
+   },
+   {
+    "reason": "no filing in the listing windows checked so far",
+    "symbol": "ELANTAS"
    },
    {
     "reason": "filed, not yet stored (capped run or failed download: see _problems.json)",
@@ -407,15 +419,7 @@
    },
    {
     "reason": "no filing in the listing windows checked so far",
-    "symbol": "ELANTAS"
-   },
-   {
-    "reason": "no filing in the listing windows checked so far",
     "symbol": "KOVAI"
-   },
-   {
-    "reason": "no filing in the listing windows checked so far",
-    "symbol": "TIMEX"
    },
    {
     "reason": "no filing in the listing windows checked so far",
@@ -427,6 +431,10 @@
    },
    {
     "reason": "no filing in the listing windows checked so far",
+    "symbol": "TIMEX"
+   },
+   {
+    "reason": "no filing in the listing windows checked so far",
     "symbol": "FIBE"
    },
    {
@@ -435,15 +443,7 @@
    },
    {
     "reason": "no filing in the listing windows checked so far",
-    "symbol": "LALBABA"
-   },
-   {
-    "reason": "no filing in the listing windows checked so far",
     "symbol": "BENGALASM"
-   },
-   {
-    "reason": "no filing in the listing windows checked so far",
-    "symbol": "TMCINDIA"
    },
    {
     "reason": "no filing in the listing windows checked so far",
@@ -451,7 +451,7 @@
    },
    {
     "reason": "no filing in the listing windows checked so far",
-    "symbol": "INTEGRIS"
+    "symbol": "TMCINDIA"
    }
   ]
  }
