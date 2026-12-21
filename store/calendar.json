@@ -1,5 +1,5 @@
 {
- "lastChecked": "2026-12-19T13:48:09+05:30",
+ "lastChecked": "2026-12-22T03:17:24+05:30",
  "noData": {
   "2023-11-14": {
    "checks": 1,
@@ -1454,14 +1454,22 @@
    "final": true
   },
   "2026-12-19": {
-   "checks": 2,
+   "checks": 3,
+   "final": false
+  },
+  "2026-12-20": {
+   "checks": 1,
+   "final": false
+  },
+  "2026-12-22": {
+   "checks": 1,
    "final": false
   }
  },
  "snapshotsChecked": {
-  "constituents": "2026-12-15",
-  "equity_list": "2026-12-15",
-  "symbol_change": "2026-12-15"
+  "constituents": "2026-12-22",
+  "equity_list": "2026-12-22",
+  "symbol_change": "2026-12-22"
  },
  "tradingDays": [
   "2023-11-15",
@@ -2231,6 +2239,7 @@
   "2026-12-15",
   "2026-12-16",
   "2026-12-17",
-  "2026-12-18"
+  "2026-12-18",
+  "2026-12-21"
  ]
 }
