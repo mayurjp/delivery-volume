@@ -1,7 +1,7 @@
 {
  "coverage": {
-  "completeCompanies": 1718,
-  "completeShare": 0.7021,
+  "completeCompanies": 1716,
+  "completeShare": 0.6981,
   "meetsTarget": false,
   "quarters": [
    "2025-12-31",
@@ -10,22 +10,22 @@
    "2026-09-30"
   ],
   "storedPerQuarter": {
-   "2025-12-31": 1723,
-   "2026-03-31": 1754,
-   "2026-06-30": 1859,
-   "2026-09-30": 2177
+   "2025-12-31": 1721,
+   "2026-03-31": 1752,
+   "2026-06-30": 1857,
+   "2026-09-30": 2184
   },
   "target": 0.95,
-  "universe": 2447
+  "universe": 2458
  },
- "generated": "2026-12-19T08:18:18+00:00",
+ "generated": "2026-12-22T09:21:02+00:00",
  "lastRun": {
   "cap": 600,
   "capped": false,
   "invalid": 2,
   "listingCalls": 1,
   "mode": "daily",
-  "notInUniverse": 217,
+  "notInUniverse": 210,
   "problems": 2,
   "quarters": [
    "2025-12-31",
@@ -33,17 +33,17 @@
    "2026-06-30",
    "2026-09-30"
   ],
-  "requests": 5,
-  "skipped": 2187,
+  "requests": 15,
+  "skipped": 2184,
   "smeDropped": 0,
-  "stored": 0,
-  "xbrl": 2
+  "stored": 10,
+  "xbrl": 12
  },
  "missingCount": {
-  "2025-12-31": 724,
-  "2026-03-31": 693,
-  "2026-06-30": 588,
-  "2026-09-30": 270
+  "2025-12-31": 737,
+  "2026-03-31": 706,
+  "2026-06-30": 601,
+  "2026-09-30": 274
  },
  "missingSample": {
   "2025-12-31": [
@@ -117,15 +117,11 @@
    },
    {
     "reason": "no filing in the listing windows checked so far",
-    "symbol": "MOLBIO"
-   },
-   {
-    "reason": "no filing in the listing windows checked so far",
     "symbol": "SEDEMAC"
    },
    {
     "reason": "no filing in the listing windows checked so far",
-    "symbol": "CMPDI"
+    "symbol": "MOLBIO"
    },
    {
     "reason": "no filing in the listing windows checked so far",
@@ -137,11 +133,15 @@
    },
    {
     "reason": "no filing in the listing windows checked so far",
-    "symbol": "FRACTAL"
+    "symbol": "CMPDI"
    },
    {
     "reason": "no filing in the listing windows checked so far",
     "symbol": "LALITHAA"
+   },
+   {
+    "reason": "no filing in the listing windows checked so far",
+    "symbol": "FRACTAL"
    },
    {
     "reason": "no filing in the listing windows checked so far",
@@ -243,11 +243,11 @@
    },
    {
     "reason": "no filing in the listing windows checked so far",
-    "symbol": "EDELALTS"
+    "symbol": "ESDS"
    },
    {
     "reason": "no filing in the listing windows checked so far",
-    "symbol": "ESDS"
+    "symbol": "EDELALTS"
    }
   ],
   "2026-06-30": [
@@ -345,11 +345,11 @@
    },
    {
     "reason": "no filing in the listing windows checked so far",
-    "symbol": "EDELALTS"
+    "symbol": "ESDS"
    },
    {
     "reason": "no filing in the listing windows checked so far",
-    "symbol": "ESDS"
+    "symbol": "EDELALTS"
    }
   ],
   "2026-09-30": [
@@ -399,15 +399,15 @@
    },
    {
     "reason": "no filing in the listing windows checked so far",
+    "symbol": "TONBO"
+   },
+   {
+    "reason": "no filing in the listing windows checked so far",
     "symbol": "PARASHLTH"
    },
    {
     "reason": "no filing in the listing windows checked so far",
     "symbol": "ATOMBERG"
-   },
-   {
-    "reason": "no filing in the listing windows checked so far",
-    "symbol": "TONBO"
    },
    {
     "reason": "no filing in the listing windows checked so far",
@@ -427,6 +427,10 @@
    },
    {
     "reason": "no filing in the listing windows checked so far",
+    "symbol": "FIBE"
+   },
+   {
+    "reason": "no filing in the listing windows checked so far",
     "symbol": "KAMAHOLD"
    },
    {
@@ -435,23 +439,19 @@
    },
    {
     "reason": "no filing in the listing windows checked so far",
-    "symbol": "FIBE"
-   },
-   {
-    "reason": "no filing in the listing windows checked so far",
     "symbol": "KENNAMET"
    },
    {
     "reason": "no filing in the listing windows checked so far",
-    "symbol": "BENGALASM"
+    "symbol": "TMCINDIA"
+   },
+   {
+    "reason": "no filing in the listing windows checked so far",
+    "symbol": "INTEGRIS"
    },
    {
     "reason": "no filing in the listing windows checked so far",
     "symbol": "KIRLFER"
-   },
-   {
-    "reason": "no filing in the listing windows checked so far",
-    "symbol": "TMCINDIA"
    }
   ]
  }
