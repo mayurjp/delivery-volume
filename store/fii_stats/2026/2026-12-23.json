@@ -1,0 +1,165 @@
+{
+ "date": "2026-12-23",
+ "rows": [
+  {
+   "buyAmtCr": 6392.91,
+   "buyContracts": 36933.0,
+   "category": "INDEX FUTURES",
+   "level": "total",
+   "oiAmtCr": 37447.46,
+   "oiContracts": 218776.0,
+   "sellAmtCr": 6721.03,
+   "sellContracts": 38849.0
+  },
+  {
+   "buyAmtCr": 1865.11,
+   "buyContracts": 9872.0,
+   "category": "BANKNIFTY FUTURES",
+   "level": "instrument",
+   "oiAmtCr": 8131.14,
+   "oiContracts": 42961.0,
+   "sellAmtCr": 1958.31,
+   "sellContracts": 10357.0
+  },
+  {
+   "buyAmtCr": 0.51,
+   "buyContracts": 3.0,
+   "category": "FINNIFTY FUTURES",
+   "level": "instrument",
+   "oiAmtCr": 19.77,
+   "oiContracts": 116.0,
+   "sellAmtCr": 0.85,
+   "sellContracts": 5.0
+  },
+  {
+   "buyAmtCr": 1016.18,
+   "buyContracts": 5929.0,
+   "category": "MIDCPNIFTY FUTURES",
+   "level": "instrument",
+   "oiAmtCr": 3677.04,
+   "oiContracts": 21432.0,
+   "sellAmtCr": 913.94,
+   "sellContracts": 5329.0
+  },
+  {
+   "buyAmtCr": 3508.59,
+   "buyContracts": 21115.0,
+   "category": "NIFTY FUTURES",
+   "level": "instrument",
+   "oiAmtCr": 25551.59,
+   "oiContracts": 153889.0,
+   "sellAmtCr": 3845.24,
+   "sellContracts": 23143.0
+  },
+  {
+   "buyAmtCr": 0.0,
+   "buyContracts": 0.0,
+   "category": "NIFTYFPI FUTURES",
+   "level": "instrument",
+   "oiAmtCr": 0.0,
+   "oiContracts": 0.0,
+   "sellAmtCr": 0.0,
+   "sellContracts": 0.0
+  },
+  {
+   "buyAmtCr": 2.51,
+   "buyContracts": 14.0,
+   "category": "NIFTYNXT50 FUTURES",
+   "level": "instrument",
+   "oiAmtCr": 67.92,
+   "oiContracts": 378.0,
+   "sellAmtCr": 2.69,
+   "sellContracts": 15.0
+  },
+  {
+   "buyAmtCr": 1025015.29,
+   "buyContracts": 6101058.0,
+   "category": "INDEX OPTIONS",
+   "level": "total",
+   "oiAmtCr": 453879.45,
+   "oiContracts": 2660441.0,
+   "sellAmtCr": 1026811.26,
+   "sellContracts": 6108439.0
+  },
+  {
+   "buyAmtCr": 97431.1,
+   "buyContracts": 512872.0,
+   "category": "BANKNIFTY OPTIONS",
+   "level": "instrument",
+   "oiAmtCr": 99216.46,
+   "oiContracts": 525034.0,
+   "sellAmtCr": 99046.27,
+   "sellContracts": 521115.0
+  },
+  {
+   "buyAmtCr": 1144.25,
+   "buyContracts": 6667.0,
+   "category": "FINNIFTY OPTIONS",
+   "level": "instrument",
+   "oiAmtCr": 1711.41,
+   "oiContracts": 10051.0,
+   "sellAmtCr": 1207.73,
+   "sellContracts": 7094.0
+  },
+  {
+   "buyAmtCr": 11097.93,
+   "buyContracts": 64532.0,
+   "category": "MIDCPNIFTY OPTIONS",
+   "level": "instrument",
+   "oiAmtCr": 9368.49,
+   "oiContracts": 54593.0,
+   "sellAmtCr": 11829.04,
+   "sellContracts": 68740.0
+  },
+  {
+   "buyAmtCr": 915336.67,
+   "buyContracts": 5516958.0,
+   "category": "NIFTY OPTIONS",
+   "level": "instrument",
+   "oiAmtCr": 343530.77,
+   "oiContracts": 2070473.0,
+   "sellAmtCr": 914720.41,
+   "sellContracts": 5511448.0
+  },
+  {
+   "buyAmtCr": 0.0,
+   "buyContracts": 0.0,
+   "category": "NIFTYFPI OPTIONS",
+   "level": "instrument",
+   "oiAmtCr": 2.64,
+   "oiContracts": 15.0,
+   "sellAmtCr": 0.31,
+   "sellContracts": 2.0
+  },
+  {
+   "buyAmtCr": 5.34,
+   "buyContracts": 29.0,
+   "category": "NIFTYNXT50 OPTIONS",
+   "level": "instrument",
+   "oiAmtCr": 49.67,
+   "oiContracts": 275.0,
+   "sellAmtCr": 7.5,
+   "sellContracts": 40.0
+  },
+  {
+   "buyAmtCr": 140992.74,
+   "buyContracts": 2151999.0,
+   "category": "STOCK FUTURES",
+   "level": "total",
+   "oiAmtCr": 422287.63,
+   "oiContracts": 6340367.0,
+   "sellAmtCr": 140578.41,
+   "sellContracts": 2131952.0
+  },
+  {
+   "buyAmtCr": 29274.55,
+   "buyContracts": 408652.0,
+   "category": "STOCK OPTIONS",
+   "level": "total",
+   "oiAmtCr": 106334.55,
+   "oiContracts": 1524483.0,
+   "sellAmtCr": 28248.2,
+   "sellContracts": 393277.0
+  }
+ ]
+}
