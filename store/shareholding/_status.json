@@ -1,7 +1,7 @@
 {
  "coverage": {
-  "completeCompanies": 1715,
-  "completeShare": 0.698,
+  "completeCompanies": 1714,
+  "completeShare": 0.697,
   "meetsTarget": false,
   "quarters": [
    "2025-12-31",
@@ -10,22 +10,22 @@
    "2026-09-30"
   ],
   "storedPerQuarter": {
-   "2025-12-31": 1720,
-   "2026-03-31": 1751,
-   "2026-06-30": 1856,
-   "2026-09-30": 2183
+   "2025-12-31": 1719,
+   "2026-03-31": 1750,
+   "2026-06-30": 1855,
+   "2026-09-30": 2182
   },
   "target": 0.95,
-  "universe": 2457
+  "universe": 2459
  },
- "generated": "2026-12-23T08:58:15+00:00",
+ "generated": "2026-12-24T09:07:35+00:00",
  "lastRun": {
   "cap": 600,
   "capped": false,
   "invalid": 2,
   "listingCalls": 1,
   "mode": "daily",
-  "notInUniverse": 211,
+  "notInUniverse": 212,
   "problems": 2,
   "quarters": [
    "2025-12-31",
@@ -33,17 +33,17 @@
    "2026-06-30",
    "2026-09-30"
   ],
-  "requests": 5,
-  "skipped": 2193,
+  "requests": 6,
+  "skipped": 2191,
   "smeDropped": 0,
-  "stored": 0,
-  "xbrl": 2
+  "stored": 1,
+  "xbrl": 3
  },
  "missingCount": {
-  "2025-12-31": 737,
-  "2026-03-31": 706,
-  "2026-06-30": 601,
-  "2026-09-30": 274
+  "2025-12-31": 740,
+  "2026-03-31": 709,
+  "2026-06-30": 604,
+  "2026-09-30": 277
  },
  "missingSample": {
   "2025-12-31": [
@@ -105,11 +105,11 @@
    },
    {
     "reason": "no filing in the listing windows checked so far",
-    "symbol": "TVSHLTD"
+    "symbol": "MILKYMIST"
    },
    {
     "reason": "no filing in the listing windows checked so far",
-    "symbol": "MILKYMIST"
+    "symbol": "TVSHLTD"
    },
    {
     "reason": "no filing in the listing windows checked so far",
@@ -117,19 +117,15 @@
    },
    {
     "reason": "no filing in the listing windows checked so far",
-    "symbol": "SEDEMAC"
-   },
-   {
-    "reason": "no filing in the listing windows checked so far",
     "symbol": "MOLBIO"
    },
    {
     "reason": "no filing in the listing windows checked so far",
-    "symbol": "LALITHAA"
+    "symbol": "SEDEMAC"
    },
    {
     "reason": "no filing in the listing windows checked so far",
-    "symbol": "CLEANMAX"
+    "symbol": "LALITHAA"
    },
    {
     "reason": "no filing in the listing windows checked so far",
@@ -138,6 +134,10 @@
    {
     "reason": "no filing in the listing windows checked so far",
     "symbol": "CMPDI"
+   },
+   {
+    "reason": "no filing in the listing windows checked so far",
+    "symbol": "CLEANMAX"
    },
    {
     "reason": "no filing in the listing windows checked so far",
@@ -203,11 +203,11 @@
    },
    {
     "reason": "no filing in the listing windows checked so far",
-    "symbol": "TVSHLTD"
+    "symbol": "MILKYMIST"
    },
    {
     "reason": "no filing in the listing windows checked so far",
-    "symbol": "MILKYMIST"
+    "symbol": "TVSHLTD"
    },
    {
     "reason": "no filing in the listing windows checked so far",
@@ -235,19 +235,19 @@
    },
    {
     "reason": "no filing in the listing windows checked so far",
-    "symbol": "VEDPOWER"
-   },
-   {
-    "reason": "no filing in the listing windows checked so far",
     "symbol": "HORIZONIND"
    },
    {
     "reason": "no filing in the listing windows checked so far",
-    "symbol": "EDELALTS"
+    "symbol": "VEDPOWER"
    },
    {
     "reason": "no filing in the listing windows checked so far",
     "symbol": "ESDS"
+   },
+   {
+    "reason": "no filing in the listing windows checked so far",
+    "symbol": "EDELALTS"
    }
   ],
   "2026-06-30": [
@@ -305,11 +305,11 @@
    },
    {
     "reason": "no filing in the listing windows checked so far",
-    "symbol": "TVSHLTD"
+    "symbol": "MILKYMIST"
    },
    {
     "reason": "no filing in the listing windows checked so far",
-    "symbol": "MILKYMIST"
+    "symbol": "TVSHLTD"
    },
    {
     "reason": "no filing in the listing windows checked so far",
@@ -345,11 +345,11 @@
    },
    {
     "reason": "no filing in the listing windows checked so far",
-    "symbol": "EDELALTS"
+    "symbol": "ESDS"
    },
    {
     "reason": "no filing in the listing windows checked so far",
-    "symbol": "ESDS"
+    "symbol": "EDELALTS"
    }
   ],
   "2026-09-30": [
@@ -395,11 +395,15 @@
    },
    {
     "reason": "no filing in the listing windows checked so far",
+    "symbol": "INCRDFIN"
+   },
+   {
+    "reason": "no filing in the listing windows checked so far",
     "symbol": "TONBO"
    },
    {
     "reason": "no filing in the listing windows checked so far",
-    "symbol": "INCRDFIN"
+    "symbol": "SVATANTRA"
    },
    {
     "reason": "no filing in the listing windows checked so far",
@@ -423,11 +427,11 @@
    },
    {
     "reason": "no filing in the listing windows checked so far",
-    "symbol": "TANFACIND"
+    "symbol": "FIBE"
    },
    {
     "reason": "no filing in the listing windows checked so far",
-    "symbol": "FIBE"
+    "symbol": "TANFACIND"
    },
    {
     "reason": "no filing in the listing windows checked so far",
@@ -435,11 +439,11 @@
    },
    {
     "reason": "no filing in the listing windows checked so far",
-    "symbol": "KENNAMET"
+    "symbol": "TIMEX"
    },
    {
     "reason": "no filing in the listing windows checked so far",
-    "symbol": "TIMEX"
+    "symbol": "KENNAMET"
    },
    {
     "reason": "no filing in the listing windows checked so far",
@@ -448,10 +452,6 @@
    {
     "reason": "no filing in the listing windows checked so far",
     "symbol": "INTEGRIS"
-   },
-   {
-    "reason": "no filing in the listing windows checked so far",
-    "symbol": "TMCINDIA"
    }
   ]
  }
