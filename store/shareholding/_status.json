@@ -18,14 +18,14 @@
   "target": 0.95,
   "universe": 2470
  },
- "generated": "2026-12-29T09:51:08+00:00",
+ "generated": "2026-12-30T09:41:51+00:00",
  "lastRun": {
   "cap": 600,
   "capped": false,
   "invalid": 2,
   "listingCalls": 1,
   "mode": "daily",
-  "notInUniverse": 206,
+  "notInUniverse": 207,
   "problems": 2,
   "quarters": [
    "2025-12-31",
@@ -33,11 +33,11 @@
    "2026-06-30",
    "2026-09-30"
   ],
-  "requests": 14,
-  "skipped": 2189,
+  "requests": 5,
+  "skipped": 2197,
   "smeDropped": 0,
-  "stored": 9,
-  "xbrl": 11
+  "stored": 0,
+  "xbrl": 2
  },
  "missingCount": {
   "2025-12-31": 753,
@@ -97,11 +97,11 @@
    },
    {
     "reason": "no filing in the listing windows checked so far",
-    "symbol": "PRISMOYO"
+    "symbol": "CARLINDIA"
    },
    {
     "reason": "no filing in the listing windows checked so far",
-    "symbol": "CARLINDIA"
+    "symbol": "PRISMOYO"
    },
    {
     "reason": "no filing in the listing windows checked so far",
@@ -121,19 +121,19 @@
    },
    {
     "reason": "no filing in the listing windows checked so far",
-    "symbol": "MOLBIO"
-   },
-   {
-    "reason": "no filing in the listing windows checked so far",
     "symbol": "SEDEMAC"
    },
    {
     "reason": "no filing in the listing windows checked so far",
-    "symbol": "LALITHAA"
+    "symbol": "MOLBIO"
    },
    {
     "reason": "no filing in the listing windows checked so far",
     "symbol": "BAYERCROP"
+   },
+   {
+    "reason": "no filing in the listing windows checked so far",
+    "symbol": "LALITHAA"
    },
    {
     "reason": "no filing in the listing windows checked so far",
@@ -145,7 +145,7 @@
    },
    {
     "reason": "no filing in the listing windows checked so far",
-    "symbol": "BAJAJNIV"
+    "symbol": "FRACTAL"
    }
   ],
   "2026-03-31": [
@@ -195,11 +195,11 @@
    },
    {
     "reason": "no filing in the listing windows checked so far",
-    "symbol": "PRISMOYO"
+    "symbol": "CARLINDIA"
    },
    {
     "reason": "no filing in the listing windows checked so far",
-    "symbol": "CARLINDIA"
+    "symbol": "PRISMOYO"
    },
    {
     "reason": "no filing in the listing windows checked so far",
@@ -219,11 +219,11 @@
    },
    {
     "reason": "no filing in the listing windows checked so far",
-    "symbol": "LALITHAA"
+    "symbol": "BAYERCROP"
    },
    {
     "reason": "no filing in the listing windows checked so far",
-    "symbol": "BAYERCROP"
+    "symbol": "LALITHAA"
    },
    {
     "reason": "no filing in the listing windows checked so far",
@@ -243,7 +243,7 @@
    },
    {
     "reason": "no filing in the listing windows checked so far",
-    "symbol": "HORIZONIND"
+    "symbol": "VEDPOWER"
    },
    {
     "reason": "no filing in the listing windows checked so far",
@@ -297,11 +297,11 @@
    },
    {
     "reason": "no filing in the listing windows checked so far",
-    "symbol": "PRISMOYO"
+    "symbol": "CARLINDIA"
    },
    {
     "reason": "no filing in the listing windows checked so far",
-    "symbol": "CARLINDIA"
+    "symbol": "PRISMOYO"
    },
    {
     "reason": "no filing in the listing windows checked so far",
@@ -325,11 +325,11 @@
    },
    {
     "reason": "no filing in the listing windows checked so far",
-    "symbol": "LALITHAA"
+    "symbol": "BAYERCROP"
    },
    {
     "reason": "no filing in the listing windows checked so far",
-    "symbol": "BAYERCROP"
+    "symbol": "LALITHAA"
    },
    {
     "reason": "no filing in the listing windows checked so far",
@@ -349,7 +349,7 @@
    },
    {
     "reason": "no filing in the listing windows checked so far",
-    "symbol": "HORIZONIND"
+    "symbol": "EDELALTS"
    }
   ],
   "2026-09-30": [
@@ -379,11 +379,11 @@
    },
    {
     "reason": "no filing in the listing windows checked so far",
-    "symbol": "PRISMOYO"
+    "symbol": "CARLINDIA"
    },
    {
     "reason": "no filing in the listing windows checked so far",
-    "symbol": "CARLINDIA"
+    "symbol": "PRISMOYO"
    },
    {
     "reason": "no filing in the listing windows checked so far",
@@ -430,16 +430,16 @@
     "symbol": "KOVAI"
    },
    {
-    "reason": "no filing in the listing windows checked so far",
-    "symbol": "FIBE"
-   },
-   {
     "reason": "filed, not yet stored (capped run or failed download: see _problems.json)",
     "symbol": "MONEYVIEW"
    },
    {
     "reason": "no filing in the listing windows checked so far",
-    "symbol": "TANFACIND"
+    "symbol": "FIBE"
+   },
+   {
+    "reason": "no filing in the listing windows checked so far",
+    "symbol": "TIMEX"
    },
    {
     "reason": "no filing in the listing windows checked so far",
@@ -447,7 +447,7 @@
    },
    {
     "reason": "no filing in the listing windows checked so far",
-    "symbol": "TIMEX"
+    "symbol": "TANFACIND"
    },
    {
     "reason": "no filing in the listing windows checked so far",
