@@ -1,153 +1,51 @@
 {
  "coverage": {
-  "completeCompanies": 1712,
-  "completeShare": 0.6931,
+  "completeCompanies": 0,
+  "completeShare": 0.0,
   "meetsTarget": false,
   "quarters": [
-   "2025-12-31",
    "2026-03-31",
    "2026-06-30",
-   "2026-09-30"
+   "2026-09-30",
+   "2026-12-31"
   ],
   "storedPerQuarter": {
-   "2025-12-31": 1717,
-   "2026-03-31": 1748,
-   "2026-06-30": 1853,
-   "2026-09-30": 2188
+   "2026-03-31": 1747,
+   "2026-06-30": 1852,
+   "2026-09-30": 2188,
+   "2026-12-31": 0
   },
   "target": 0.95,
-  "universe": 2470
+  "universe": 2473
  },
- "generated": "2026-12-30T09:41:51+00:00",
+ "generated": "2026-12-31T09:42:47+00:00",
  "lastRun": {
   "cap": 600,
   "capped": false,
   "invalid": 2,
   "listingCalls": 1,
   "mode": "daily",
-  "notInUniverse": 207,
-  "problems": 2,
+  "notInUniverse": 202,
+  "problems": 3,
   "quarters": [
-   "2025-12-31",
    "2026-03-31",
    "2026-06-30",
-   "2026-09-30"
+   "2026-09-30",
+   "2026-12-31"
   ],
-  "requests": 5,
-  "skipped": 2197,
+  "requests": 6,
+  "skipped": 2196,
   "smeDropped": 0,
-  "stored": 0,
-  "xbrl": 2
+  "stored": 1,
+  "xbrl": 3
  },
  "missingCount": {
-  "2025-12-31": 753,
-  "2026-03-31": 722,
-  "2026-06-30": 617,
-  "2026-09-30": 282
+  "2026-03-31": 726,
+  "2026-06-30": 621,
+  "2026-09-30": 285,
+  "2026-12-31": 2473
  },
  "missingSample": {
-  "2025-12-31": [
-   {
-    "reason": "no filing in the listing windows checked so far",
-    "symbol": "JPL"
-   },
-   {
-    "reason": "no filing in the listing windows checked so far",
-    "symbol": "VAML"
-   },
-   {
-    "reason": "no filing in the listing windows checked so far",
-    "symbol": "CANBK"
-   },
-   {
-    "reason": "no filing in the listing windows checked so far",
-    "symbol": "MANIPALHOS"
-   },
-   {
-    "reason": "no filing in the listing windows checked so far",
-    "symbol": "SBIFUNDS"
-   },
-   {
-    "reason": "no filing in the listing windows checked so far",
-    "symbol": "MCX"
-   },
-   {
-    "reason": "no filing in the listing windows checked so far",
-    "symbol": "MAHACOAL"
-   },
-   {
-    "reason": "no filing in the listing windows checked so far",
-    "symbol": "INDOMIM"
-   },
-   {
-    "reason": "no filing in the listing windows checked so far",
-    "symbol": "ABBOTINDIA"
-   },
-   {
-    "reason": "no filing in the listing windows checked so far",
-    "symbol": "ZETWERK"
-   },
-   {
-    "reason": "no filing in the listing windows checked so far",
-    "symbol": "DHOOTTRANS"
-   },
-   {
-    "reason": "no filing in the listing windows checked so far",
-    "symbol": "ENCUBE"
-   },
-   {
-    "reason": "no filing in the listing windows checked so far",
-    "symbol": "CARLINDIA"
-   },
-   {
-    "reason": "no filing in the listing windows checked so far",
-    "symbol": "PRISMOYO"
-   },
-   {
-    "reason": "no filing in the listing windows checked so far",
-    "symbol": "HFCL"
-   },
-   {
-    "reason": "no filing in the listing windows checked so far",
-    "symbol": "MILKYMIST"
-   },
-   {
-    "reason": "no filing in the listing windows checked so far",
-    "symbol": "TVSHLTD"
-   },
-   {
-    "reason": "no filing in the listing windows checked so far",
-    "symbol": "SHADOWFAX"
-   },
-   {
-    "reason": "no filing in the listing windows checked so far",
-    "symbol": "SEDEMAC"
-   },
-   {
-    "reason": "no filing in the listing windows checked so far",
-    "symbol": "MOLBIO"
-   },
-   {
-    "reason": "no filing in the listing windows checked so far",
-    "symbol": "BAYERCROP"
-   },
-   {
-    "reason": "no filing in the listing windows checked so far",
-    "symbol": "LALITHAA"
-   },
-   {
-    "reason": "no filing in the listing windows checked so far",
-    "symbol": "CMPDI"
-   },
-   {
-    "reason": "no filing in the listing windows checked so far",
-    "symbol": "CLEANMAX"
-   },
-   {
-    "reason": "no filing in the listing windows checked so far",
-    "symbol": "FRACTAL"
-   }
-  ],
   "2026-03-31": [
    {
     "reason": "no filing in the listing windows checked so far",
@@ -215,11 +113,11 @@
    },
    {
     "reason": "no filing in the listing windows checked so far",
-    "symbol": "MOLBIO"
+    "symbol": "SDE"
    },
    {
     "reason": "no filing in the listing windows checked so far",
-    "symbol": "BAYERCROP"
+    "symbol": "MOLBIO"
    },
    {
     "reason": "no filing in the listing windows checked so far",
@@ -227,11 +125,15 @@
    },
    {
     "reason": "no filing in the listing windows checked so far",
-    "symbol": "BAJAJNIV"
+    "symbol": "BAYERCROP"
    },
    {
     "reason": "no filing in the listing windows checked so far",
     "symbol": "JNPR"
+   },
+   {
+    "reason": "no filing in the listing windows checked so far",
+    "symbol": "BAJAJNIV"
    },
    {
     "reason": "no filing in the listing windows checked so far",
@@ -244,10 +146,6 @@
    {
     "reason": "no filing in the listing windows checked so far",
     "symbol": "VEDPOWER"
-   },
-   {
-    "reason": "no filing in the listing windows checked so far",
-    "symbol": "EDELALTS"
    }
   ],
   "2026-06-30": [
@@ -285,11 +183,11 @@
    },
    {
     "reason": "no filing in the listing windows checked so far",
-    "symbol": "TIINDIA"
+    "symbol": "DHOOTTRANS"
    },
    {
     "reason": "no filing in the listing windows checked so far",
-    "symbol": "DHOOTTRANS"
+    "symbol": "TIINDIA"
    },
    {
     "reason": "no filing in the listing windows checked so far",
@@ -317,6 +215,10 @@
    },
    {
     "reason": "no filing in the listing windows checked so far",
+    "symbol": "SDE"
+   },
+   {
+    "reason": "no filing in the listing windows checked so far",
     "symbol": "KIOCL"
    },
    {
@@ -325,19 +227,19 @@
    },
    {
     "reason": "no filing in the listing windows checked so far",
-    "symbol": "BAYERCROP"
-   },
-   {
-    "reason": "no filing in the listing windows checked so far",
     "symbol": "LALITHAA"
    },
    {
     "reason": "no filing in the listing windows checked so far",
-    "symbol": "BAJAJNIV"
+    "symbol": "BAYERCROP"
    },
    {
     "reason": "no filing in the listing windows checked so far",
     "symbol": "JNPR"
+   },
+   {
+    "reason": "no filing in the listing windows checked so far",
+    "symbol": "BAJAJNIV"
    },
    {
     "reason": "no filing in the listing windows checked so far",
@@ -346,10 +248,6 @@
    {
     "reason": "no filing in the listing windows checked so far",
     "symbol": "BONFIG"
-   },
-   {
-    "reason": "no filing in the listing windows checked so far",
-    "symbol": "EDELALTS"
    }
   ],
   "2026-09-30": [
@@ -387,6 +285,10 @@
    },
    {
     "reason": "no filing in the listing windows checked so far",
+    "symbol": "SDE"
+   },
+   {
+    "reason": "no filing in the listing windows checked so far",
     "symbol": "BAYERCROP"
    },
    {
@@ -415,11 +317,11 @@
    },
    {
     "reason": "no filing in the listing windows checked so far",
-    "symbol": "ATOMBERG"
+    "symbol": "PARASHLTH"
    },
    {
     "reason": "no filing in the listing windows checked so far",
-    "symbol": "PARASHLTH"
+    "symbol": "ATOMBERG"
    },
    {
     "reason": "no filing in the listing windows checked so far",
@@ -430,12 +332,16 @@
     "symbol": "KOVAI"
    },
    {
-    "reason": "filed, not yet stored (capped run or failed download: see _problems.json)",
-    "symbol": "MONEYVIEW"
+    "reason": "no filing in the listing windows checked so far",
+    "symbol": "FIBE"
    },
    {
     "reason": "no filing in the listing windows checked so far",
-    "symbol": "FIBE"
+    "symbol": "KAMAHOLD"
+   },
+   {
+    "reason": "filed, not yet stored (capped run or failed download: see _problems.json)",
+    "symbol": "MONEYVIEW"
    },
    {
     "reason": "no filing in the listing windows checked so far",
@@ -443,15 +349,109 @@
    },
    {
     "reason": "no filing in the listing windows checked so far",
-    "symbol": "KAMAHOLD"
-   },
-   {
-    "reason": "no filing in the listing windows checked so far",
     "symbol": "TANFACIND"
+   }
+  ],
+  "2026-12-31": [
+   {
+    "reason": "no filing in the listing windows checked so far",
+    "symbol": "RELIANCE"
    },
    {
     "reason": "no filing in the listing windows checked so far",
-    "symbol": "INTEGRIS"
+    "symbol": "HDFCBANK"
+   },
+   {
+    "reason": "no filing in the listing windows checked so far",
+    "symbol": "JPL"
+   },
+   {
+    "reason": "no filing in the listing windows checked so far",
+    "symbol": "BHARTIARTL"
+   },
+   {
+    "reason": "no filing in the listing windows checked so far",
+    "symbol": "ICICIBANK"
+   },
+   {
+    "reason": "no filing in the listing windows checked so far",
+    "symbol": "SBIN"
+   },
+   {
+    "reason": "no filing in the listing windows checked so far",
+    "symbol": "TCS"
+   },
+   {
+    "reason": "no filing in the listing windows checked so far",
+    "symbol": "BAJFINANCE"
+   },
+   {
+    "reason": "no filing in the listing windows checked so far",
+    "symbol": "LT"
+   },
+   {
+    "reason": "no filing in the listing windows checked so far",
+    "symbol": "SUNPHARMA"
+   },
+   {
+    "reason": "no filing in the listing windows checked so far",
+    "symbol": "KOTAKBANK"
+   },
+   {
+    "reason": "no filing in the listing windows checked so far",
+    "symbol": "HINDUNILVR"
+   },
+   {
+    "reason": "no filing in the listing windows checked so far",
+    "symbol": "LICI"
+   },
+   {
+    "reason": "no filing in the listing windows checked so far",
+    "symbol": "INFY"
+   },
+   {
+    "reason": "no filing in the listing windows checked so far",
+    "symbol": "AXISBANK"
+   },
+   {
+    "reason": "no filing in the listing windows checked so far",
+    "symbol": "TITAN"
+   },
+   {
+    "reason": "no filing in the listing windows checked so far",
+    "symbol": "M&M"
+   },
+   {
+    "reason": "no filing in the listing windows checked so far",
+    "symbol": "ADANIPORTS"
+   },
+   {
+    "reason": "no filing in the listing windows checked so far",
+    "symbol": "MARUTI"
+   },
+   {
+    "reason": "no filing in the listing windows checked so far",
+    "symbol": "ETERNAL"
+   },
+   {
+    "reason": "no filing in the listing windows checked so far",
+    "symbol": "HCLTECH"
+   },
+   {
+    "reason": "no filing in the listing windows checked so far",
+    "symbol": "ITC"
+   },
+   {
+    "reason": "no filing in the listing windows checked so far",
+    "symbol": "ULTRACEMCO"
+   },
+   {
+    "reason": "no filing in the listing windows checked so far",
+    "symbol": "DIVISLAB"
+   },
+   {
+    "reason": "no filing in the listing windows checked so far",
+    "symbol": "HAL"
    }
   ]
  }
