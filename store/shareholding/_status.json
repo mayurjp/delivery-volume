@@ -11,39 +11,39 @@
   ],
   "storedPerQuarter": {
    "2026-03-31": 1747,
-   "2026-06-30": 1852,
-   "2026-09-30": 2188,
+   "2026-06-30": 1851,
+   "2026-09-30": 2189,
    "2026-12-31": 0
   },
   "target": 0.95,
-  "universe": 2472
+  "universe": 2473
  },
- "generated": "2027-01-01T10:00:12+00:00",
+ "generated": "2027-01-02T09:27:41+00:00",
  "lastRun": {
   "cap": 600,
   "capped": false,
-  "invalid": 2,
+  "invalid": 3,
   "listingCalls": 1,
   "mode": "daily",
-  "notInUniverse": 202,
-  "problems": 2,
+  "notInUniverse": 201,
+  "problems": 3,
   "quarters": [
    "2026-03-31",
    "2026-06-30",
    "2026-09-30",
    "2026-12-31"
   ],
-  "requests": 5,
-  "skipped": 2197,
+  "requests": 7,
+  "skipped": 2196,
   "smeDropped": 0,
-  "stored": 0,
-  "xbrl": 2
+  "stored": 1,
+  "xbrl": 4
  },
  "missingCount": {
-  "2026-03-31": 725,
-  "2026-06-30": 620,
+  "2026-03-31": 726,
+  "2026-06-30": 622,
   "2026-09-30": 284,
-  "2026-12-31": 2472
+  "2026-12-31": 2473
  },
  "missingSample": {
   "2026-03-31": [
@@ -101,11 +101,11 @@
    },
    {
     "reason": "no filing in the listing windows checked so far",
-    "symbol": "HFCL"
+    "symbol": "MILKYMIST"
    },
    {
     "reason": "no filing in the listing windows checked so far",
-    "symbol": "MILKYMIST"
+    "symbol": "HFCL"
    },
    {
     "reason": "no filing in the listing windows checked so far",
@@ -129,7 +129,7 @@
    },
    {
     "reason": "no filing in the listing windows checked so far",
-    "symbol": "JNPR"
+    "symbol": "ANJALILAB"
    },
    {
     "reason": "no filing in the listing windows checked so far",
@@ -137,7 +137,7 @@
    },
    {
     "reason": "no filing in the listing windows checked so far",
-    "symbol": "ANJALILAB"
+    "symbol": "JNPR"
    },
    {
     "reason": "no filing in the listing windows checked so far",
@@ -203,11 +203,11 @@
    },
    {
     "reason": "no filing in the listing windows checked so far",
-    "symbol": "HFCL"
+    "symbol": "MILKYMIST"
    },
    {
     "reason": "no filing in the listing windows checked so far",
-    "symbol": "MILKYMIST"
+    "symbol": "HFCL"
    },
    {
     "reason": "no filing in the listing windows checked so far",
@@ -235,7 +235,7 @@
    },
    {
     "reason": "no filing in the listing windows checked so far",
-    "symbol": "JNPR"
+    "symbol": "ANJALILAB"
    },
    {
     "reason": "no filing in the listing windows checked so far",
@@ -243,7 +243,7 @@
    },
    {
     "reason": "no filing in the listing windows checked so far",
-    "symbol": "ANJALILAB"
+    "symbol": "JNPR"
    },
    {
     "reason": "no filing in the listing windows checked so far",
@@ -336,20 +336,20 @@
     "symbol": "KOVAI"
    },
    {
-    "reason": "no filing in the listing windows checked so far",
-    "symbol": "KAMAHOLD"
-   },
-   {
-    "reason": "no filing in the listing windows checked so far",
-    "symbol": "TIMEX"
-   },
-   {
     "reason": "filed, not yet stored (capped run or failed download: see _problems.json)",
     "symbol": "MONEYVIEW"
    },
    {
     "reason": "no filing in the listing windows checked so far",
     "symbol": "TANFACIND"
+   },
+   {
+    "reason": "no filing in the listing windows checked so far",
+    "symbol": "TIMEX"
+   },
+   {
+    "reason": "no filing in the listing windows checked so far",
+    "symbol": "KAMAHOLD"
    }
   ],
   "2026-12-31": [
@@ -407,11 +407,11 @@
    },
    {
     "reason": "no filing in the listing windows checked so far",
-    "symbol": "INFY"
+    "symbol": "AXISBANK"
    },
    {
     "reason": "no filing in the listing windows checked so far",
-    "symbol": "AXISBANK"
+    "symbol": "INFY"
    },
    {
     "reason": "no filing in the listing windows checked so far",
@@ -419,11 +419,11 @@
    },
    {
     "reason": "no filing in the listing windows checked so far",
-    "symbol": "ADANIPORTS"
+    "symbol": "TITAN"
    },
    {
     "reason": "no filing in the listing windows checked so far",
-    "symbol": "TITAN"
+    "symbol": "ADANIPORTS"
    },
    {
     "reason": "no filing in the listing windows checked so far",
@@ -443,11 +443,11 @@
    },
    {
     "reason": "no filing in the listing windows checked so far",
-    "symbol": "HAL"
+    "symbol": "ADANIPOWER"
    },
    {
     "reason": "no filing in the listing windows checked so far",
-    "symbol": "ADANIPOWER"
+    "symbol": "HAL"
    },
    {
     "reason": "no filing in the listing windows checked so far",
